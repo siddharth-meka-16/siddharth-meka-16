@@ -18,7 +18,7 @@ Live demos: [ResQ](https://res-q-six.vercel.app) · [AgriVeda AI](https://agrive
 <img src="assets/heatmap-title.svg" width="100%" alt="Live contributions" />
 <img src="assets/heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
 
-<img src="https://leetcard.jacoblin.cool/Siddharth_OP?theme=dark&font=Outfit&ext=heatmap" width="70%" alt="Live LeetCode stats" />
+<img src="assets/leetcode-card.svg" width="70%" alt="Live LeetCode stats" />
 
 ### Let’s build something
 

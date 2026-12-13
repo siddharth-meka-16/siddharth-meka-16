@@ -13,8 +13,28 @@ jobs:
       - run: python3 scripts/heatmap.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Update LeetCode card
+        continue-on-error: true
+        run: |
+          tmp_file="$(mktemp /tmp/leetcode-card.XXXXXX.svg)"
+          trap 'rm -f "$tmp_file"' EXIT
+          if curl -fsSL --max-time 60 "https://leetcard.jacoblin.cool/Siddharth_OP?theme=dark&font=Outfit&ext=heatmap" -o "$tmp_file" && \
+             python3 -c '
+          import sys, xml.etree.ElementTree as ET
+          data = open(sys.argv[1], "rb").read()
+          root = ET.fromstring(data)
+          assert root.tag.endswith("svg")
+          text = "".join(root.itertext())
+          assert "Siddharth_OP" in text and "Heatmap" in text
+          assert all(k in text for k in ("Easy", "Medium", "Hard"))
+          assert "error" not in text.lower()
+          ' "$tmp_file"; then
+            mv "$tmp_file" assets/leetcode-card.svg
+          else
+            echo "::warning::LeetCode card download failed or returned an invalid SVG; keeping existing assets/leetcode-card.svg"
+          fi
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/heatmap.svg
+          git add assets/heatmap.svg assets/leetcode-card.svg
           git diff --cached --quiet || (git commit -m "Update heatmap" && git push)
