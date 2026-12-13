@@ -11,9 +11,9 @@ I turn ideas into working products, from disaster relief to farming advice,<br/>
 <a href="https://github.com/siddharth-meka-16/AI-code-explainer"><img src="assets/explainer.svg" width="49%" alt="AI Code Explainer" /></a>
 <a href="https://github.com/siddharth-meka-16/FRAUD-SHIELD"><img src="assets/fraud.svg" width="49%" alt="Fraud Shield" /></a>
 
-**[AgriVeda AI live demo](https://agrivedaai.vercel.app)**
+Live demos: [ResQ](https://res-q-six.vercel.app) · [AgriVeda AI](https://agrivedaai.vercel.app)
 
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit" />
+<img src="assets/toolkit-animated.svg" width="100%" alt="Toolkit" />
 
 <img src="assets/heatmap-title.svg" width="100%" alt="Live contributions" />
 <img src="assets/heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
