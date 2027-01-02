@@ -179,7 +179,7 @@
       <g transform="translate(404, 0)">
         <rect width="190" height="48" rx="8" fill="#10070C" stroke="#701A3D" stroke-width="1"/>
         <text x="14" y="18" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#C77B9B" letter-spacing="1.2">TOTAL PRACTICE</text>
-        <text x="14" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" fill="#F8F0F3">83 DAYS <tspan font-size="9.5" font-weight="400" fill="#8E6B7A">logged</tspan></text>
+        <text x="14" y="38" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5" font-weight="700" fill="#F8F0F3">82 DAYS <tspan font-size="9.5" font-weight="400" fill="#8E6B7A">logged</tspan></text>
       </g>
     </g>
 
